@@ -1,13 +1,196 @@
 {
-  "generatedAt": "2026-12-11T12:00:44.493Z",
+  "generatedAt": "2026-12-12T12:18:51.706Z",
   "generator": "GitHub Actions RSS updater",
   "dates": [
-    "2026-12-11"
+    "2026-12-12"
   ],
   "stories": [
     {
-      "id": "2026-12-11-the-verge-after-outcry-chamberlain-decides-it-doesn-t-own-your-data",
-      "date": "2026-12-11",
+      "id": "2026-12-12-the-verge-ai-fan-films-have-none-of-their-low-budget-predecessors-human-charm",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "The Verge：重要 AI 动态",
+      "sourceTitle": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "The Verge 报道关注「The Verge：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+      "source": "The Verge",
+      "region": "global",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "time": "20:00",
+      "importance": "高",
+      "tags": [
+        "大事",
+        "The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+      "size": "cover",
+      "readMinutes": 3
+    },
+    {
+      "id": "2026-12-12-the-verge-google-s-synthid-detector-is-checking-for-c2pa-metadata-now",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "Google：重要 AI 动态",
+      "sourceTitle": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "The Verge 报道关注「Google：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made",
+      "source": "The Verge",
+      "region": "global",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "time": "07:13",
+      "importance": "高",
+      "tags": [
+        "Google",
+        "Meta",
+        "大事",
+        "The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "size": "tall",
+      "readMinutes": 4
+    },
+    {
+      "id": "2026-12-12-techcrunch-spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "TechCrunch：重要 AI 动态",
+      "sourceTitle": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "TechCrunch 报道关注「TechCrunch：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "source": "TechCrunch",
+      "region": "global",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "time": "04:57",
+      "importance": "高",
+      "tags": [
+        "大事",
+        "TechCrunch"
+      ],
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=85",
+      "size": "wide",
+      "readMinutes": 5
+    },
+    {
+      "id": "2026-12-12-techcrunch-zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot",
+      "date": "2026-12-12",
+      "category": "商业融资",
+      "title": "TechCrunch：AI 商业与融资动态",
+      "sourceTitle": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "TechCrunch 报道关注「TechCrunch：AI 商业与融资动态」。重点看资本和产业资源正在流向哪些 AI 场景。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "融资与交易能反映资本正在押注哪些 AI 场景，也能提示哪些赛道进入加速期。",
+      "sourceExcerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "source": "TechCrunch",
+      "region": "global",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "time": "08:11",
+      "importance": "高",
+      "tags": [
+        "商业融资",
+        "TechCrunch"
+      ],
+      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=82",
+      "size": "medium",
+      "readMinutes": 3
+    },
+    {
+      "id": "2026-12-12-the-verge-the-minimalist-phones-are-starting-to-figure-it-out",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "The Verge：重要 AI 动态",
+      "sourceTitle": "The minimalist phones are starting to figure it out",
+      "summary": "The Verge 报道关注「The Verge：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its ph",
+      "source": "The Verge",
+      "region": "global",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "time": "23:00",
+      "importance": "高",
+      "tags": [
+        "大事",
+        "The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "size": "small",
+      "readMinutes": 4
+    },
+    {
+      "id": "2026-12-12-the-verge-openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio",
+      "date": "2026-12-12",
+      "category": "模型更新",
+      "title": "OpenAI：模型与能力更新",
+      "sourceTitle": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "The Verge 报道关注「OpenAI：模型与能力更新」。重点看模型能力、开放策略和真实任务表现是否发生变化。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "模型更新会直接影响工具选择、成本结构和应用能力边界，值得观察真实任务表现。",
+      "sourceExcerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first,",
+      "source": "The Verge",
+      "region": "global",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "time": "03:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "模型更新",
+        "The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "size": "cover",
+      "readMinutes": 5
+    },
+    {
+      "id": "2026-12-12-openai-news-introducing-gpt-6-3-astra",
+      "date": "2026-12-12",
+      "category": "模型更新",
+      "title": "OpenAI News：模型与能力更新",
+      "sourceTitle": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI News 报道关注「OpenAI News：模型与能力更新」。重点看模型能力、开放策略和真实任务表现是否发生变化。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "模型更新会直接影响工具选择、成本结构和应用能力边界，值得观察真实任务表现。",
+      "sourceExcerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI News",
+      "region": "global",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "time": "03:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "模型更新",
+        "OpenAI News"
+      ],
+      "image": "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=82",
+      "size": "tall",
+      "readMinutes": 3
+    },
+    {
+      "id": "2026-12-12-the-verge-meta-s-muse-charm-is-a-little-too-cute",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "Meta：重要 AI 动态",
+      "sourceTitle": "Meta’s Muse Charm is a little too cute",
+      "summary": "The Verge 报道关注「Meta：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "source": "The Verge",
+      "region": "global",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "time": "21:00",
+      "importance": "中",
+      "tags": [
+        "Meta",
+        "大事",
+        "The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "size": "wide",
+      "readMinutes": 4
+    },
+    {
+      "id": "2026-12-12-the-verge-after-outcry-chamberlain-decides-it-doesn-t-own-your-data",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "The Verge：重要 AI 动态",
       "sourceTitle": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -18,41 +201,18 @@
       "region": "global",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
       "time": "17:07",
-      "importance": "高",
+      "importance": "中",
       "tags": [
         "大事",
         "The Verge"
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "cover",
-      "readMinutes": 3
+      "size": "medium",
+      "readMinutes": 5
     },
     {
-      "id": "2026-12-11-techcrunch-ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "date": "2026-12-11",
-      "category": "AI 产品工具",
-      "title": "TechCrunch：AI 产品工具动态",
-      "sourceTitle": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "TechCrunch 报道关注「TechCrunch：AI 产品工具动态」。重点看它是否会改变创作者、开发者或企业用户的日常工作流。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "产品工具新闻的关键不只是功能发布，而是它是否会改变日常工作流和用户入口。",
-      "sourceExcerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "time": "15:41",
-      "importance": "高",
-      "tags": [
-        "智能体",
-        "产品工具",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=82",
-      "size": "tall",
-      "readMinutes": 4
-    },
-    {
-      "id": "2026-12-11-the-verge-jensen-huang-says-nvidia-will-retain-ownership-of-ai-cloud-systems-to-",
-      "date": "2026-12-11",
+      "id": "2026-12-12-the-verge-jensen-huang-says-nvidia-will-retain-ownership-of-ai-cloud-systems-to-",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "NVIDIA：重要 AI 动态",
       "sourceTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -63,158 +223,19 @@
       "region": "global",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "time": "05:28",
-      "importance": "高",
+      "importance": "中",
       "tags": [
         "Nvidia",
         "大事",
         "The Verge"
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "wide",
-      "readMinutes": 5
-    },
-    {
-      "id": "2026-12-11-techcrunch-here-is-jensen-huang-s-plan-to-stop-nvidia-chip-diversion",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "NVIDIA：重要 AI 动态",
-      "sourceTitle": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "summary": "TechCrunch 报道关注「NVIDIA：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "time": "05:20",
-      "importance": "高",
-      "tags": [
-        "Nvidia",
-        "大事",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85",
-      "size": "medium",
-      "readMinutes": 3
-    },
-    {
-      "id": "2026-12-11-the-verge-cryptography-for-normies",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "The Verge：重要 AI 动态",
-      "sourceTitle": "Cryptography for normies",
-      "summary": "The Verge 报道关注「The Verge：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and so",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "time": "01:37",
-      "importance": "高",
-      "tags": [
-        "大事",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,0,100,100",
       "size": "small",
-      "readMinutes": 4
-    },
-    {
-      "id": "2026-12-11-techcrunch-nvidia-s-stock-gives-back-its-huang-bump-entirely",
-      "date": "2026-12-11",
-      "category": "商业融资",
-      "title": "NVIDIA：AI 商业与融资动态",
-      "sourceTitle": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "TechCrunch 报道关注「NVIDIA：AI 商业与融资动态」。重点看资本和产业资源正在流向哪些 AI 场景。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "融资与交易能反映资本正在押注哪些 AI 场景，也能提示哪些赛道进入加速期。",
-      "sourceExcerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "time": "08:55",
-      "importance": "中",
-      "tags": [
-        "Nvidia",
-        "商业融资",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=82",
-      "size": "cover",
-      "readMinutes": 5
-    },
-    {
-      "id": "2026-12-11-the-verge-the-homeview-s-first-big-update-lets-you-chat-with-ai-assistants-like-",
-      "date": "2026-12-11",
-      "category": "模型更新",
-      "title": "Claude：模型与能力更新",
-      "sourceTitle": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "The Verge 报道关注「Claude：模型与能力更新」。重点看模型能力、开放策略和真实任务表现是否发生变化。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "模型更新会直接影响工具选择、成本结构和应用能力边界，值得观察真实任务表现。",
-      "sourceExcerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. ",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "time": "05:59",
-      "importance": "中",
-      "tags": [
-        "Claude",
-        "GPT",
-        "模型更新",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "tall",
       "readMinutes": 3
     },
     {
-      "id": "2026-12-11-the-verge-google-s-new-gemini-transcription-models-are-built-right-into-the-app",
-      "date": "2026-12-11",
-      "category": "模型更新",
-      "title": "Google：模型与能力更新",
-      "sourceTitle": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "The Verge 报道关注「Google：模型与能力更新」。重点看模型能力、开放策略和真实任务表现是否发生变化。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "模型更新会直接影响工具选择、成本结构和应用能力边界，值得观察真实任务表现。",
-      "sourceExcerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 c",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "time": "03:29",
-      "importance": "中",
-      "tags": [
-        "Google",
-        "Gemini",
-        "模型更新",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "wide",
-      "readMinutes": 4
-    },
-    {
-      "id": "2026-12-11-the-verge-meet-the-man-who-designed-anthropic-s-wild-corporate-structure",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "Anthropic：重要 AI 动态",
-      "sourceTitle": "Meet the man who designed Anthropic’s wild corporate structure",
-      "summary": "The Verge 报道关注「Anthropic：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "time": "23:00",
-      "importance": "中",
-      "tags": [
-        "Anthropic",
-        "大事",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "medium",
-      "readMinutes": 5
-    },
-    {
-      "id": "2026-12-11-openai-news-investing-in-san-francisco",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-investing-in-san-francisco",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Investing in San Francisco",
@@ -231,59 +252,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
-      "size": "small",
-      "readMinutes": 3
-    },
-    {
-      "id": "2026-12-11-techcrunch-google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "date": "2026-12-11",
-      "category": "商业融资",
-      "title": "Google：AI 商业与融资动态",
-      "sourceTitle": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "TechCrunch 报道关注「Google：AI 商业与融资动态」。重点看资本和产业资源正在流向哪些 AI 场景。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "融资与交易能反映资本正在押注哪些 AI 场景，也能提示哪些赛道进入加速期。",
-      "sourceExcerpt": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "time": "05:14",
-      "importance": "中",
-      "tags": [
-        "Google",
-        "商业融资",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=82",
+      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
       "size": "cover",
       "readMinutes": 4
     },
     {
-      "id": "2026-12-11-the-verge-i-wore-google-s-trendy-new-ai-glasses-for-a-week",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "Google：重要 AI 动态",
-      "sourceTitle": "I wore Google’s trendy new AI glasses for a week",
-      "summary": "The Verge 报道关注「Google：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bite",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "time": "22:00",
-      "importance": "中",
-      "tags": [
-        "Google",
-        "大事",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "tall",
-      "readMinutes": 5
-    },
-    {
-      "id": "2026-12-11-openai-news-honoring-human-rights-defenders",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-honoring-human-rights-defenders",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Honoring human rights defenders",
@@ -300,59 +275,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
-      "size": "wide",
-      "readMinutes": 3
-    },
-    {
-      "id": "2026-12-11-techcrunch-nscale-s-anthropic-data-center-on-hold-as-nvidia-s-austerity-bites",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "Anthropic：重要 AI 动态",
-      "sourceTitle": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "TechCrunch 报道关注「Anthropic：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "time": "22:58",
-      "importance": "中",
-      "tags": [
-        "Anthropic",
-        "Nvidia",
-        "大事",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1500&q=85",
-      "size": "medium",
-      "readMinutes": 4
-    },
-    {
-      "id": "2026-12-11-the-verge-the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "The Verge：重要 AI 动态",
-      "sourceTitle": "The transition to post-quantum cryptography is urgent but confusing",
-      "summary": "The Verge 报道关注「The Verge：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
-      "sourceExcerpt": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world",
-      "source": "The Verge",
-      "region": "global",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "time": "01:34",
-      "importance": "中",
-      "tags": [
-        "大事",
-        "The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "size": "small",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
+      "size": "tall",
       "readMinutes": 5
     },
     {
-      "id": "2026-12-11-openai-news-reconstructing-molecular-structures-with-ai",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Reconstructing molecular structures with AI",
@@ -369,36 +298,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
-      "size": "cover",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=85",
+      "size": "wide",
       "readMinutes": 3
     },
     {
-      "id": "2026-12-11-techcrunch-gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "date": "2026-12-11",
-      "category": "模型更新",
-      "title": "Gemini：模型与能力更新",
-      "sourceTitle": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "TechCrunch 报道关注「Gemini：模型与能力更新」。重点看模型能力、开放策略和真实任务表现是否发生变化。英文原题保留在卡片下方，方便回到原文核对细节。",
-      "analysis": "模型更新会直接影响工具选择、成本结构和应用能力边界，值得观察真实任务表现。",
-      "sourceExcerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "source": "TechCrunch",
-      "region": "global",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "time": "02:49",
-      "importance": "中",
-      "tags": [
-        "Gemini",
-        "模型更新",
-        "TechCrunch"
-      ],
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=82",
-      "size": "tall",
-      "readMinutes": 4
-    },
-    {
-      "id": "2026-12-11-openai-news-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-he",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-openai-and-moonshot-partner-to-introduce-earlier-interventions-to-he",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI：重要 AI 动态",
       "sourceTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -415,13 +321,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
-      "size": "wide",
-      "readMinutes": 5
+      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
+      "size": "medium",
+      "readMinutes": 4
     },
     {
-      "id": "2026-12-11-openai-news-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-how-mazda-and-openai-are-rethinking-automotive-design-with-astra",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI：重要 AI 动态",
       "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -438,13 +344,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85",
-      "size": "medium",
-      "readMinutes": 3
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=85",
+      "size": "small",
+      "readMinutes": 5
     },
     {
-      "id": "2026-12-11-openai-news-how-much-water-and-electricity-does-ai-use",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "How much water and electricity does AI use?",
@@ -461,13 +367,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
-      "size": "small",
-      "readMinutes": 4
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85",
+      "size": "cover",
+      "readMinutes": 3
     },
     {
-      "id": "2026-12-11-openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-scaling-a-coordinated-response-to-critical-vulnerabilities",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Scaling a coordinated response to critical vulnerabilities",
@@ -484,13 +390,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
-      "size": "cover",
-      "readMinutes": 5
+      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
+      "size": "tall",
+      "readMinutes": 4
     },
     {
-      "id": "2026-12-11-openai-news-millennium-expands-access-to-openai-models-and-expertise",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-millennium-expands-access-to-openai-models-and-expertise",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI：重要 AI 动态",
       "sourceTitle": "Millennium expands access to OpenAI models and expertise",
@@ -507,13 +413,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1500&q=85",
-      "size": "tall",
-      "readMinutes": 3
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
+      "size": "wide",
+      "readMinutes": 5
     },
     {
-      "id": "2026-12-11-openai-news-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryp",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryp",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI：重要 AI 动态",
       "sourceTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -531,13 +437,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
-      "size": "wide",
-      "readMinutes": 4
+      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
+      "size": "medium",
+      "readMinutes": 3
     },
     {
-      "id": "2026-12-11-openai-news-expanding-ai-access-for-california-s-public-servants",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-expanding-ai-access-for-california-s-public-servants",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Expanding AI access for California’s public servants",
@@ -554,13 +460,13 @@
         "大事",
         "OpenAI News"
       ],
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=85",
-      "size": "medium",
-      "readMinutes": 5
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=85",
+      "size": "small",
+      "readMinutes": 4
     },
     {
-      "id": "2026-12-11-openai-news-sierra-completes-3-months-of-work-in-2-days-with-codex",
-      "date": "2026-12-11",
+      "id": "2026-12-12-openai-news-sierra-completes-3-months-of-work-in-2-days-with-codex",
+      "date": "2026-12-12",
       "category": "AI 大事",
       "title": "OpenAI News：重要 AI 动态",
       "sourceTitle": "Sierra completes 3 months of work in 2 days with Codex",
@@ -577,59 +483,128 @@
         "大事",
         "OpenAI News"
       ],
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
+      "size": "cover",
+      "readMinutes": 5
+    },
+    {
+      "id": "2026-12-12-openai-news-how-we-measure-alignment",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "OpenAI News：重要 AI 动态",
+      "sourceTitle": "How we measure alignment",
+      "summary": "OpenAI News 报道关注「OpenAI News：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "OpenAI News",
+      "region": "global",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "time": "20:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "大事",
+        "OpenAI News"
+      ],
       "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1500&q=85",
+      "size": "tall",
+      "readMinutes": 3
+    },
+    {
+      "id": "2026-12-12-openai-news-pillsbury-is-rethinking-access-to-its-collective-legal-knowledge",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "OpenAI News：重要 AI 动态",
+      "sourceTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "OpenAI News 报道关注「OpenAI News：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "source": "OpenAI News",
+      "region": "global",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "time": "16:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "大事",
+        "OpenAI News"
+      ],
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1500&q=85",
+      "size": "wide",
+      "readMinutes": 4
+    },
+    {
+      "id": "2026-12-12-openai-news-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "OpenAI News：重要 AI 动态",
+      "sourceTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "OpenAI News 报道关注「OpenAI News：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "OpenAI News",
+      "region": "global",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "time": "04:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "大事",
+        "OpenAI News"
+      ],
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=85",
+      "size": "medium",
+      "readMinutes": 5
+    },
+    {
+      "id": "2026-12-12-openai-news-joint-statement-on-transition-to-post-quantum-cryptography",
+      "date": "2026-12-12",
+      "category": "AI 大事",
+      "title": "OpenAI News：重要 AI 动态",
+      "sourceTitle": "Joint statement on transition to post-quantum cryptography",
+      "summary": "OpenAI News 报道关注「OpenAI News：重要 AI 动态」。它可能影响行业主线、公司竞争和后续产品节奏。英文原题保留在卡片下方，方便回到原文核对细节。",
+      "analysis": "这类消息通常会影响 AI 行业的主线判断，适合放在今日重点里追踪后续变化。",
+      "sourceExcerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "source": "OpenAI News",
+      "region": "global",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "time": "16:00",
+      "importance": "中",
+      "tags": [
+        "OpenAI",
+        "大事",
+        "OpenAI News"
+      ],
+      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
       "size": "small",
       "readMinutes": 3
     },
     {
-      "id": "2026-12-11-infoq-doordash-98",
-      "date": "2026-12-11",
-      "category": "模型更新",
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "sourceTitle": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "summary": "InfoQ 中文 报道关注「DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了」。这条适合用来观察国内模型能力和发布节奏，建议结合原文判断它对行业主线的实际影响。",
+      "id": "2026-12-12-infoq-ai",
+      "date": "2026-12-12",
+      "category": "AI 产品工具",
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "sourceTitle": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "summary": "InfoQ 中文 报道关注「我看着没问题：评判 AI 输出，需要你自身具备知识基础」。这条适合用来观察中国 AI 产品和企业应用落地，建议结合原文判断它对行业主线的实际影响。",
       "analysis": "这条来自中国 AI 生态，适合用来补足国内模型、产品、算力、政策和资本动向的观察。重点看它是否会改变国内 AI 应用落地和企业采用节奏。",
       "sourceExcerpt": "点击查看原文>",
       "source": "InfoQ 中文",
       "region": "china",
-      "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
-      "time": "22:00",
+      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+      "time": "19:00",
       "importance": "中",
       "tags": [
         "中国 AI",
-        "模型更新",
+        "产品工具",
         "InfoQ 中文"
       ],
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=82",
+      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=82",
       "size": "cover",
       "readMinutes": 4
     },
     {
-      "id": "2026-12-11-omai-vlx-x1-ai",
-      "date": "2026-12-11",
-      "category": "AI 大事",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "sourceTitle": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "summary": "量子位 报道：Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "analysis": "这条来自中国 AI 生态，适合用来补足国内模型、产品、算力、政策和资本动向的观察。重点看它是否会改变国内 AI 应用落地和企业采用节奏。",
-      "sourceExcerpt": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "source": "量子位",
-      "region": "china",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "time": "15:10",
-      "importance": "中",
-      "tags": [
-        "中国 AI",
-        "大事",
-        "量子位"
-      ],
-      "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1500&q=85",
-      "size": "tall",
-      "readMinutes": 5
-    },
-    {
-      "id": "2026-12-11-qwen-blog-qwen3guard-real-time-safety-for-your-token-stream",
-      "date": "2026-12-11",
+      "id": "2026-12-12-qwen-blog-qwen3guard-real-time-safety-for-your-token-stream",
+      "date": "2026-12-12",
       "category": "政策与安全",
       "title": "Qwen3Guard：Token 流实时安全防护",
       "sourceTitle": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -647,7 +622,30 @@
         "政策与安全",
         "Qwen Blog"
       ],
-      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=82",
+      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=82",
+      "size": "tall",
+      "readMinutes": 5
+    },
+    {
+      "id": "2026-12-12-alphafold-deepmind",
+      "date": "2026-12-12",
+      "category": "模型更新",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "sourceTitle": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "summary": "量子位 报道关注「谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的」。这条适合用来观察国内模型能力和发布节奏，建议结合原文判断它对行业主线的实际影响。",
+      "analysis": "这条来自中国 AI 生态，适合用来补足国内模型、产品、算力、政策和资本动向的观察。重点看它是否会改变国内 AI 应用落地和企业采用节奏。",
+      "sourceExcerpt": "两款语音模型，一并放送",
+      "source": "量子位",
+      "region": "china",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "time": "22:12",
+      "importance": "中",
+      "tags": [
+        "中国 AI",
+        "模型更新",
+        "量子位"
+      ],
+      "image": "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=82",
       "size": "wide",
       "readMinutes": 3
     }
